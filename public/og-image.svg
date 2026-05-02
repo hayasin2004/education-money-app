@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <!-- 背景 -->
+  <rect width="1200" height="630" fill="#FFD600"/>
+  <!-- 外枠ボーダー（NeoPop スタイル） -->
+  <rect x="16" y="16" width="1168" height="598" fill="none" stroke="#000000" stroke-width="8"/>
+  <!-- 3D シャドウ効果 -->
+  <rect x="28" y="28" width="1168" height="598" fill="none" stroke="#000000" stroke-width="4" opacity="0.3"/>
+
+  <!-- メインタイトル -->
+  <text
+    x="600"
+    y="270"
+    font-family="'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif"
+    font-size="96"
+    font-weight="700"
+    fill="#000000"
+    text-anchor="middle"
+    dominant-baseline="middle"
+  >おうえんノート 📓</text>
+
+  <!-- サブタイトル -->
+  <text
+    x="600"
+    y="380"
+    font-family="'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif"
+    font-size="42"
+    font-weight="400"
+    fill="#000000"
+    text-anchor="middle"
+    dominant-baseline="middle"
+  >こどもとまなぶ おこづかいアプリ</text>
+
+  <!-- タグライン -->
+  <rect x="300" y="440" width="600" height="60" fill="#000000" rx="4"/>
+  <text
+    x="600"
+    y="472"
+    font-family="'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif"
+    font-size="28"
+    font-weight="700"
+    fill="#FFD600"
+    text-anchor="middle"
+    dominant-baseline="middle"
+  >お手伝い × 株価 × 金融教育 — 無料</text>
+</svg>
