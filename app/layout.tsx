@@ -10,7 +10,13 @@ const notoSansJP = Noto_Sans_JP({
   variable: "--font-noto-sans-jp",
 });
 
+const BASE_URL = 'https://education-money-app-git-main-hayasin2004s-projects.vercel.app';
+
 export const metadata: Metadata = {
+  metadataBase: new URL(BASE_URL),
+  alternates: {
+    canonical: '/',
+  },
   title: {
     default: 'おうえんノート | こどもとまなぶ おこづかいアプリ',
     template: '%s | おうえんノート',
@@ -43,6 +49,7 @@ export const metadata: Metadata = {
     title: 'おうえんノート | こどもとまなぶ おこづかいアプリ',
     description:
       'お手伝いで稼いで、株に投資。日経平均と連動したお小遣い管理で、小学生がお金の動きを体感できる無料の学習アプリ。親子で金融教育を始めよう。',
+    url: BASE_URL,
     locale: 'ja_JP',
     type: 'website',
     siteName: 'おうえんノート',

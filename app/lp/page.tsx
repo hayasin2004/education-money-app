@@ -6,11 +6,13 @@ import HowItWorksSection from "./components/HowItWorksSection";
 import FaqSection from "./components/FaqSection";
 import CtaSection from "./components/CtaSection";
 
+const BASE_URL = 'https://education-money-app-git-main-hayasin2004s-projects.vercel.app';
+
 // ─── SEO / OGP ─────────────────────────────────────────────────
 export const metadata: Metadata = {
   title: "おうえんノート｜親子で学ぶ、株価連動お小遣い帳",
   description:
-    "お手伝いで稼いで、株に投資。日経平均と連動したお小遣い管理で、子どもがお金の動きを体感できる学習アプリ。",
+    "お手伝いで稼いで、株に投資。日経平均と連動したお小遣い管理で、子どもがお金の動きを体感できる学習アプリ。登録不要・無料で今すぐ始められます。",
   keywords: [
     'おこづかい',
     'こどもの金融教育',
@@ -20,12 +22,15 @@ export const metadata: Metadata = {
     '小学生 お金',
     '金融教育 無料',
   ],
+  alternates: {
+    canonical: '/lp',
+  },
   robots: { index: true, follow: true },
   openGraph: {
     title: "おうえんノート｜親子で学ぶ、株価連動お小遣い帳",
     description:
-      "お手伝いで稼いで、株に投資。日経平均と連動したお小遣い管理で、子どもがお金の動きを体感できる学習アプリ。",
-    url: "https://ouen-note.vercel.app/lp",
+      "お手伝いで稼いで、株に投資。日経平均と連動したお小遣い管理で、子どもがお金の動きを体感できる学習アプリ。登録不要・無料で今すぐ始められます。",
+    url: `${BASE_URL}/lp`,
     siteName: "おうえんノート",
     images: [
       {
@@ -42,7 +47,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "おうえんノート｜親子で学ぶ、株価連動お小遣い帳",
     description:
-      "お手伝いで稼いで、株に投資。日経平均と連動したお小遣い管理で、子どもがお金の動きを体感できる学習アプリ。",
+      "お手伝いで稼いで、株に投資。日経平均と連動したお小遣い管理で、子どもがお金の動きを体感できる学習アプリ。登録不要・無料で今すぐ始められます。",
     images: ["/og-image.svg"],
   },
 };
@@ -62,8 +67,8 @@ const softwareJsonLd = {
     price: "0",
     priceCurrency: "JPY",
   },
-  url: "https://ouen-note.vercel.app/lp",
-  image: "https://ouen-note.vercel.app/og-image.svg",
+  url: `${BASE_URL}/lp`,
+  image: `${BASE_URL}/og-image.svg`,
 };
 
 // ─── JSON-LD (FAQPage) ──────────────────────────────────────────

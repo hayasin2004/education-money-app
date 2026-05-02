@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ouen-note.vercel.app/sitemap.xml
+Sitemap: https://education-money-app-git-main-hayasin2004s-projects.vercel.app/sitemap.xml
